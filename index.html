@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sai Harshitha Alla | Cybersecurity & CS Portfolio</title>
+    <!-- Google Fonts: Outfit (modern sans-serif) & Fira Code (mono coding font) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons for high-fidelity vector icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Background Glow Elements for Dark Theme -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-code">&lt;</span>SHA<span class="logo-code">/&gt;</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle Navigation">
+                <i data-lucide="menu"></i>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#contact" class="nav-link btn-secondary-nav">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="tagline">
+                    <span class="cyber-accent"><i data-lucide="shield-check" class="icon-inline"></i> Cyber Security & CSE Student</span>
+                </div>
+                <h1 class="hero-title">Sai Harshitha Alla</h1>
+                <h2 class="hero-subtitle">
+                    I build <span id="typed-text"></span><span class="typed-cursor">|</span>
+                </h2>
+                <p class="hero-desc">
+                    A passionate Computer Science student specializing in Cyber Security. I apply advanced technical skills to build secure, scalable, and intelligent applications that solve real-world problems.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span> <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+                <div class="hero-socials">
+                    <a href="mailto:harshitaalla@gmail.com" title="Email" class="social-icon">
+                        <i data-lucide="mail"></i>
+                    </a>
+                    <a href="tel:+917993513739" title="Phone" class="social-icon">
+                        <i data-lucide="phone"></i>
+                    </a>
+                    <a href="https://github.com" target="_blank" rel="noopener noreferrer" title="GitHub" class="social-icon">
+                        <i data-lucide="github"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="avatar-glow-ring"></div>
+                <div class="avatar-wrapper">
+                    <img src="avatar.png" alt="Sai Harshitha Alla Avatar" class="avatar-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About & Education Section -->
+    <section class="about-section scroll-reveal" id="about">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="subtitle-text">Journey</span>
+                <h2 class="section-title">Education & Background</h2>
+                <div class="header-line"></div>
+            </div>
+            
+            <div class="about-grid">
+                <!-- Left: Career Objective / Summary -->
+                <div class="objective-card glass">
+                    <div class="card-icon-header">
+                        <i data-lucide="target" class="card-header-icon text-cyan"></i>
+                    </div>
+                    <h3>Career Objective</h3>
+                    <p>
+                        To secure a challenging position in Computer Science where I can apply my technical skills, enhance my knowledge in emerging technologies, and contribute effectively to organizational growth.
+                    </p>
+                    <div class="objective-highlights">
+                        <div class="highlight-item">
+                            <i data-lucide="map-pin" class="text-indigo"></i>
+                            <span>Visakhapatnam, Andhra Pradesh</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i data-lucide="graduation-cap" class="text-cyan"></i>
+                            <span>B.Tech CSE (Cyber Security)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Timeline of Education -->
+                <div class="timeline-container">
+                    <!-- Education 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-badge">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-date">2024 — 2028</span>
+                            <h4>Bachelor of Technology</h4>
+                            <h5>Computer Science & Engineering (Cyber Security)</h5>
+                            <p class="timeline-inst">Vignan's Institute of Information Technology, Visakhapatnam</p>
+                            <div class="timeline-stats">
+                                <span class="badge badge-accent">CGPA: 9.20</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-badge">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-date">2021 — 2023</span>
+                            <h4>Board of Intermediate Education</h4>
+                            <p class="timeline-inst">Sri Chaitanya Junior College, Vizianagaram</p>
+                            <div class="timeline-stats">
+                                <span class="badge badge-indigo">Score: 95.3%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-badge">
+                            <i data-lucide="book-open"></i>
+                        </div>
+                        <div class="timeline-card glass">
+                            <span class="timeline-date">2020 — 2021</span>
+                            <h4>Secondary School Education</h4>
+                            <p class="timeline-inst">Sri Chaitanya Techno School, Vizianagaram</p>
+                            <div class="timeline-stats">
+                                <span class="badge badge-cyan">CGPA: 9.7</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section scroll-reveal" id="skills">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="subtitle-text">Expertise</span>
+                <h2 class="section-title">Technical & Soft Skills</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Tech Skills -->
+                <div class="skill-category-card glass">
+                    <div class="card-icon-header">
+                        <i data-lucide="code-2" class="card-header-icon text-cyan"></i>
+                        <h3>Technical Skills</h3>
+                    </div>
+                    <p class="skill-card-desc">Languages and technologies used to build secure apps.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><span class="bullet c-lang"></span> C</span>
+                        <span class="skill-tag"><span class="bullet cpp-lang"></span> C++</span>
+                        <span class="skill-tag"><span class="bullet java-lang"></span> Java</span>
+                        <span class="skill-tag"><span class="bullet python-lang"></span> Python</span>
+                        <span class="skill-tag"><span class="bullet html-lang"></span> HTML</span>
+                        <span class="skill-tag"><span class="bullet css-lang"></span> CSS</span>
+                        <span class="skill-tag"><span class="bullet js-lang"></span> JavaScript</span>
+                        <span class="skill-tag"><span class="bullet sql-lang"></span> SQL</span>
+                    </div>
+                </div>
+
+                <!-- Tools & Platforms -->
+                <div class="skill-category-card glass">
+                    <div class="card-icon-header">
+                        <i data-lucide="cpu" class="card-header-icon text-indigo"></i>
+                        <h3>Tools & Platforms</h3>
+                    </div>
+                    <p class="skill-card-desc">Environments and control systems utilized for development.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i data-lucide="github" class="tag-icon"></i> GitHub</span>
+                        <span class="skill-tag"><i data-lucide="terminal" class="tag-icon"></i> VS Code</span>
+                        <span class="skill-tag"><i data-lucide="shield" class="tag-icon"></i> Cyber Security Tools</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="skill-category-card glass">
+                    <div class="card-icon-header">
+                        <i data-lucide="users" class="card-header-icon text-purple"></i>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <p class="skill-card-desc">Workplace ethics and communication style.</p>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i data-lucide="lightbulb" class="tag-icon"></i> Problem Solving</span>
+                        <span class="skill-tag"><i data-lucide="zap" class="tag-icon"></i> Quick Learner</span>
+                        <span class="skill-tag"><i data-lucide="users-2" class="tag-icon"></i> Team Collaboration</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section scroll-reveal" id="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="subtitle-text">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="projects-container">
+                <!-- Project card for SELFHEALTH-AI -->
+                <div class="project-showcase glass">
+                    <div class="project-visual">
+                        <div class="pulse-glow"></div>
+                        <i data-lucide="heart-pulse" class="project-main-icon"></i>
+                        <span class="tech-stack-floating">Firebase + Gemini</span>
+                    </div>
+                    <div class="project-details">
+                        <div class="project-tag">AI Healthcare Platform</div>
+                        <h3 class="project-title">SELFHEALTH-AI</h3>
+                        <p class="project-description">
+                            Developed a digital healthcare platform to support rural and semi-urban populations by providing early symptom analysis, medical guidance, and digital health records.
+                        </p>
+                        
+                        <div class="project-tech-tags">
+                            <span class="tech-pill">JavaScript</span>
+                            <span class="tech-pill">Firebase</span>
+                            <span class="tech-pill">Google Cloud</span>
+                            <span class="tech-pill">Google Gemini</span>
+                            <span class="tech-pill">Google Maps</span>
+                        </div>
+
+                        <div class="project-features">
+                            <div class="feat-item">
+                                <i data-lucide="check-circle-2" class="feat-icon"></i>
+                                <span>Early Symptom Analysis via Gemini AI</span>
+                            </div>
+                            <div class="feat-item">
+                                <i data-lucide="check-circle-2" class="feat-icon"></i>
+                                <span>Interactive medical guidance & resource mapping</span>
+                            </div>
+                            <div class="feat-item">
+                                <i data-lucide="check-circle-2" class="feat-icon"></i>
+                                <span>Secure cloud storage for digital health records</span>
+                            </div>
+                        </div>
+
+                        <div class="project-links">
+                            <a href="#" class="btn btn-primary btn-sm">
+                                <span>Explore Demo</span> <i data-lucide="external-link"></i>
+                            </a>
+                            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                                <i data-lucide="github"></i> <span>Repository</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications-section scroll-reveal" id="certifications">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="subtitle-text">Credentials</span>
+                <h2 class="section-title">Certifications</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="certifications-grid">
+                <!-- Cert 1 -->
+                <div class="cert-card glass">
+                    <div class="cert-icon-box">
+                        <i data-lucide="shield-alert" class="cert-icon text-red"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Introduction to Cyber Security</h4>
+                        <p class="cert-issuer">Cisco Networking Academy</p>
+                    </div>
+                </div>
+
+                <!-- Cert 2 -->
+                <div class="cert-card glass">
+                    <div class="cert-icon-box">
+                        <i data-lucide="brain-circuit" class="cert-icon text-cyan"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Fundamentals of AI</h4>
+                        <p class="cert-issuer">IBM SkillsBuild</p>
+                    </div>
+                </div>
+
+                <!-- Cert 3 -->
+                <div class="cert-card glass">
+                    <div class="cert-icon-box">
+                        <i data-lucide="code" class="cert-icon text-indigo"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h4>HTML, CSS, JavaScript</h4>
+                        <p class="cert-issuer">Cisco Networking Academy</p>
+                    </div>
+                </div>
+
+                <!-- Cert 4 -->
+                <div class="cert-card glass">
+                    <div class="cert-icon-box">
+                        <i data-lucide="binary" class="cert-icon text-purple"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Problem Solving Through C</h4>
+                        <p class="cert-issuer">NPTEL</p>
+                    </div>
+                </div>
+
+                <!-- Cert 5 -->
+                <div class="cert-card glass">
+                    <div class="cert-icon-box">
+                        <i data-lucide="file-json-2" class="cert-icon text-green"></i>
+                    </div>
+                    <div class="cert-info">
+                        <h4>Python</h4>
+                        <p class="cert-issuer">Cisco Networking Academy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section scroll-reveal" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="subtitle-text">Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="header-line"></div>
+            </div>
+
+            <div class="contact-card glass">
+                <div class="contact-info-panel">
+                    <h3>Let's Collaborate!</h3>
+                    <p>I'm always open to discussing cyber security research, software engineering opportunities, or innovative AI projects.</p>
+                    
+                    <div class="contact-channels">
+                        <!-- Email Card -->
+                        <div class="channel-card">
+                            <div class="channel-icon">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div class="channel-detail">
+                                <span class="channel-label">Email Address</span>
+                                <span class="channel-value" id="email-value">harshitaalla@gmail.com</span>
+                            </div>
+                            <button class="btn-copy" onclick="copyText('email-value', this)" title="Copy Email">
+                                <i data-lucide="copy" class="copy-icon"></i>
+                                <span class="tooltip">Copy</span>
+                            </button>
+                        </div>
+
+                        <!-- Phone Card -->
+                        <div class="channel-card">
+                            <div class="channel-icon">
+                                <i data-lucide="phone"></i>
+                            </div>
+                            <div class="channel-detail">
+                                <span class="channel-label">Phone Number</span>
+                                <span class="channel-value" id="phone-value">+91 79935 13739</span>
+                            </div>
+                            <button class="btn-copy" onclick="copyText('phone-value', this)" title="Copy Phone">
+                                <i data-lucide="copy" class="copy-icon"></i>
+                                <span class="tooltip">Copy</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mock Contact Form for Interaction -->
+                <form class="contact-form" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label for="form-name">Name</label>
+                        <input type="text" id="form-name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-email">Email</label>
+                        <input type="email" id="form-email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="form-msg">Message</label>
+                        <textarea id="form-msg" rows="4" placeholder="Hello! I would love to talk about..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+                        <span>Send Message</span> <i data-lucide="send"></i>
+                    </button>
+                    <div class="form-feedback" id="formFeedback"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-copyright">&copy; 2026 Sai Harshitha Alla. All rights reserved.</p>
+            <p class="footer-declaration">
+                <i data-lucide="check-circle" class="icon-inline text-cyan"></i> I hereby declare that all the details mentioned above are true and correct to the best of my knowledge.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript Logic -->
+    <script src="script.js"></script>
+</body>
+</html>
